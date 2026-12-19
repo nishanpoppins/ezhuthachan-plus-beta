@@ -4,9 +4,16 @@
   "keywords": [
     "malayalam",
     "grammar-checker",
-    "spelling",
+    "spell-checker",
+    "manglish",
+    "malayalam-nlp",
+    "proofreading",
     "kerala",
-    "nlp"
+    "open-source",
+    "javascript",
+    "offline-first",
+    "nlp",
+    "spelling"
   ],
   "license": "MIT",
   "main": "assets/js/checker.js",
@@ -17,5 +24,13 @@
     "benchmark": "node tests/benchmark.js",
     "train": "python3 training/train.py"
   },
-  "version": "2.2.0"
+  "version": "2.2.0",
+  "homepage": "https://nishanpoppins.github.io/ezhuthachan-plus-beta/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nishanpoppins/ezhuthachan-plus-beta.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nishanpoppins/ezhuthachan-plus-beta/issues"
+  }
 }

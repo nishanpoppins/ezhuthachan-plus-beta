@@ -1,0 +1,15 @@
+{
+  "name": "Ezhuthachan+ Beta \u2014 Malayalam Grammar Checker",
+  "short_name": "Ezhuthachan+",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d1220",
+  "theme_color": "#0d1220",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

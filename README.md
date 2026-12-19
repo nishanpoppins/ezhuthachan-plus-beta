@@ -59,8 +59,8 @@ No build step and no dependencies. Pick any option:
 **Option 1 — just open it**
 
 ```bash
-git clone https://github.com/<your-username>/malayalam-grammar-checker.git
-cd malayalam-grammar-checker
+git clone https://github.com/nishanpoppins/ezhuthachan-plus-beta.git
+cd ezhuthachan-plus-beta
 open index.html        # macOS  (use: start index.html on Windows)
 ```
 
@@ -131,12 +131,20 @@ uncertain it shows a hint instead of changing your text. Always
 proofread important text yourself. Contributions that expand the
 dictionaries in `assets/js/checker.js` are very welcome!
 
+## 🏷️ Topics
+
+`malayalam` · `grammar-checker` · `spell-checker` · `manglish` · `malayalam-nlp` · `proofreading` · `kerala` · `open-source` · `javascript` · `offline-first`
+
 ## 🤝 Contributing
 
 1. Fork the repository.
 2. Create a branch: `git checkout -b feature/my-improvement`
 3. Make your change and run `npm test`.
 4. Open a pull request describing what you changed.
+
+## 🏷️ Topics
+
+`malayalam` · `grammar-checker` · `spell-checker` · `manglish` · `malayalam-nlp` · `proofreading` · `kerala` · `open-source` · `javascript` · `offline-first`
 
 ## 🤝 Contributing
 

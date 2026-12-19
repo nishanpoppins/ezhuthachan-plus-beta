@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nishanpoppins.github.io/ezhuthachan-plus-beta/sitemap.xml
