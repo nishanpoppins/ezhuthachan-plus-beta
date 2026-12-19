@@ -8,6 +8,8 @@
 
 Open the link, paste Malayalam / Manglish / English text, and get the corrected text instantly in your browser.
 
+> ⚠️ **Beta — still training and learning.** The model is actively being trained and improved, so it **can make mistakes** right now. Please double-check important text, and report errors via [GitHub Issues](https://github.com/nishanpoppins/ezhuthachan-plus-beta/issues) — every reported example helps it learn.
+
 **മലയാളം വ്യാകരണ പരിശോധകൻ** — a free, open-source Malayalam grammar and
 spelling checker with a modern web UI. It runs entirely in your browser:
 no server, no sign-up, no tracking, and your text never leaves your device.
