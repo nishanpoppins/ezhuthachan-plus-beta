@@ -2,6 +2,12 @@
 
 **Malayalam Grammar Checker** — open source, offline, no API.
 
+## 🌐 Live website (free, no paid domain)
+
+**👉 [nishanpoppins.github.io/ezhuthachan-plus-beta](https://nishanpoppins.github.io/ezhuthachan-plus-beta/)**
+
+Open the link, paste Malayalam / Manglish / English text, and get the corrected text instantly in your browser.
+
 **മലയാളം വ്യാകരണ പരിശോധകൻ** — a free, open-source Malayalam grammar and
 spelling checker with a modern web UI. It runs entirely in your browser:
 no server, no sign-up, no tracking, and your text never leaves your device.
