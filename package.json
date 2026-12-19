@@ -22,7 +22,8 @@
     "start": "python3 -m http.server 8000",
     "test": "node --test tests/checker.test.js",
     "benchmark": "node tests/benchmark.js",
-    "train": "python3 training/train.py"
+    "train": "python3 training/train.py",
+    "test:training": "node tests/training.js"
   },
   "version": "2.2.0",
   "homepage": "https://nishanpoppins.github.io/ezhuthachan-plus-beta/",

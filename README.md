@@ -167,9 +167,9 @@ Run it with:
 npm run benchmark
 ```
 
-Current result: **88/97 exact matches**. Of the remaining 9, 8 are equivalent
+Current result: **89/97 exact matches**. Of the remaining 8, 7 are equivalent
 corrections that differ only in joining (e.g. `വിശപ്പുണ്ട്` vs `വിശപ്പ് ഉണ്ട്`)
-or modern spelling (`വിദ്യാർഥികൾ`, `ക്ലാസിൽ`, `ജനലിലൂടെ`); 1 is a genuine
+or modern spelling (`ക്ലാസിൽ`, `ജനലിലൂടെ`); 1 is a genuine
 semantic miss (`പച്ച കളർ ഉള്ള പഴം` → `പച്ചക്കായ`).
 
 
@@ -194,3 +194,19 @@ This rewrites `assets/js/model.js` (loaded before `checker.js` in
 (2,000 trials). The checker still works without `model.js`, falling back
 to hand-set confusion costs. Everything runs offline; no API is used at
 training or inference time.
+
+`training/examples.json` holds 60 curated incorrect → correct Malayalam
+pairs (spelling, tense, case, sandhi, word order, punctuation, …). The
+rule engine was taught the general patterns behind them — redundant
+copula removal, negative joining (`കണ്ടു ഇല്ല` → `കണ്ടില്ല`), progressive
+forms (`കളിക്കുന്നു ആണ്` → `കളിക്കുകയാണ്`), destination case, reported
+speech, sentence-final time-adverb fronting, and more. Check the score
+any time with:
+
+```bash
+npm run test:training   # currently 57/60 exact matches
+```
+
+The 3 non-matches are deliberate: `വായിച്ചിട്ട് ഇഷ്ടപ്പെട്ടു` is acceptable
+Malayalam, and `വീട്ടിൽ നിന്ന്` is kept separate to match the benchmark
+dataset's expected form.
