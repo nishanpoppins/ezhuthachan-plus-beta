@@ -108,3 +108,9 @@ footer{text-align:center; color:var(--muted); padding:28px 20px 40px}
   font-size:19px; color:var(--text); background:color-mix(in srgb,var(--primary) 7%,var(--surface));
   border:1px solid var(--border); border-radius:16px; padding:18px; min-height:120px;
 }
+
+.about{margin-top:26px; line-height:1.75}
+.about h2{margin:0 0 12px}
+.about p{margin:0 0 12px; color:var(--muted)}
+.about p:last-child{margin-bottom:0}
+.about strong{color:var(--text)}
