@@ -1,0 +1,584 @@
+[
+  {
+    "category": "spelling_chandrakala_gemination",
+    "incorrect": "ഞാൻ രാവിലെ കാപ്പി കുടിച് ഓഫീസിൽ പോയി.",
+    "correct": "ഞാൻ രാവിലെ കാപ്പി കുടിച്ച് ഓഫീസിൽ പോയി.",
+    "note": "Missing chandra/gemination (ച്ച vs ച)"
+  },
+  {
+    "category": "spelling_gemination",
+    "incorrect": "അവിടെ ചെന്നപോൾ ബോസ് എന്നെ വിളിച്ചു.",
+    "correct": "അവിടെ ചെന്നപ്പോൾ ബോസ് എന്നെ വിളിച്ചു.",
+    "note": "Missing consonant doubling (പ്പ vs പ)"
+  },
+  {
+    "category": "spelling_sandhi",
+    "incorrect": "വളരെ പ്രധാനപെട്ട ഒരു കാര്യം പറഞ്ഞ് തന്നു.",
+    "correct": "വളരെ പ്രധാനപ്പെട്ട ഒരു കാര്യം പറഞ്ഞുതന്നു.",
+    "note": "Missing doubling in compound verb/adjective (പ്പെട്ട vs പെട്ട)"
+  },
+  {
+    "category": "spelling_sandhi",
+    "incorrect": "ഇന്ന് രാത്രി മഴ പെയ്യാൻ സാധ്യതയുണ്ടന്ന് വാർത്തയിൽ പറഞ്ഞു.",
+    "correct": "ഇന്ന് രാത്രി മഴ പെയ്യാൻ സാധ്യതയുണ്ടെന്ന് വാർത്തയിൽ പറഞ്ഞു.",
+    "note": "Vowel omission in sandhi (ഉണ്ടെന്ന് vs ഉണ്ടന്ന്)"
+  },
+  {
+    "category": "spelling_vowel_length",
+    "incorrect": "അവൻ നല്ല പോലെ പഠിച്ചു.",
+    "correct": "അവൻ നല്ലപോലെ പഠിച്ചു.",
+    "note": "Compound word spacing error"
+  },
+  {
+    "category": "spelling_vowel_length",
+    "incorrect": "ഈ പുസ്തകം വളരെ നലതാണ്.",
+    "correct": "ഈ പുസ്തകം വളരെ നല്ലതാണ്.",
+    "note": "Single consonant instead of geminate (ല്ല vs ല)"
+  },
+  {
+    "category": "spelling_aspirate_confusion",
+    "incorrect": "എനിക്ക് വലിയ ദുക്കം തോന്നുന്നു.",
+    "correct": "എനിക്ക് വലിയ ദുഃഖം തോന്നുന്നു.",
+    "note": "Visarga and aspirate confusion (ദുഃഖം vs ദുക്കം)"
+  },
+  {
+    "category": "spelling_chillu_confusion",
+    "incorrect": "അവൻ വീട്ടില്‍ നിന്ന് പോയി.",
+    "correct": "അവൻ വീട്ടിൽ നിന്ന് പോയി.",
+    "note": "Zero-width joiner legacy chillu vs atomic Unicode chillu (ൽ)"
+  },
+  {
+    "category": "spelling_la_zha_ra_confusion",
+    "incorrect": "ഇന്നലെ നല്ല മഴ പെയ്ത്തു.",
+    "correct": "ഇന്നലെ നല്ല മഴ പെയ്തു.",
+    "note": "Unnecessary consonant doubling in past tense"
+  },
+  {
+    "category": "spelling_la_zha_ra_confusion",
+    "incorrect": "ആ പലം വളരെ മധുരമുള്ളതാണ്.",
+    "correct": "ആ പഴം വളരെ മധുരമുള്ളതാണ്.",
+    "note": "Retroflex lateral vs approximant (ഴ vs ല)"
+  },
+  {
+    "category": "spelling_ra_tta_confusion",
+    "incorrect": "അവൻ കരഞ്ഞ് കൊണ്ട് വീട്ടിലേക്ക് ഓടി.",
+    "correct": "അവൻ കരഞ്ഞുകൊണ്ട് വീട്ടിലേക്ക് ഓടി.",
+    "note": "Spacing and sandhi error"
+  },
+  {
+    "category": "spelling_retroflex_dental",
+    "incorrect": "ആന വലിയ വനത്തിൽ താമസിക്കുന്നു.",
+    "correct": "ആന വലിയ വനത്തിൽ താമസിക്കുന്നു.",
+    "note": "Valid baseline example for negative/no-error class"
+  },
+  {
+    "category": "spelling_retroflex_dental",
+    "incorrect": "എൻ്റെ പേര് കിരൺ എന്നാണ്.",
+    "correct": "എന്റെ പേര് കിരൺ എന്നാണ്.",
+    "note": "Atomic chillu/ligature normalization (ന്റെ vs ൻ്റെ)"
+  },
+  {
+    "category": "spelling_ma_na_confusion",
+    "incorrect": "അവൻ വലിയ സന്തോശത്തിലാണ്.",
+    "correct": "അവൻ വലിയ സന്തോഷത്തിലാണ്.",
+    "note": "Sibilant confusion (ഷ vs ശ)"
+  },
+  {
+    "category": "tense_past_present_mismatch",
+    "incorrect": "ഞാൻ ഇന്നലെ സ്കൂളിൽ പോകുവാൻ ഉണ്ട്.",
+    "correct": "ഞാൻ ഇന്നലെ സ്കൂളിൽ പോയിരുന്നു.",
+    "note": "Past time adverb 'ഇന്നലെ' paired with non-past verb"
+  },
+  {
+    "category": "tense_future_past_mismatch",
+    "incorrect": "നാളെ ഞങ്ങൾ എല്ലാവരും കൂടി സിനിമക്ക് പോയിരുന്നു.",
+    "correct": "നാളെ ഞങ്ങൾ എല്ലാവരും കൂടി സിനിമയ്ക്ക് പോകും.",
+    "note": "Future adverb 'നാളെ' paired with past verb"
+  },
+  {
+    "category": "tense_past_future_mismatch",
+    "incorrect": "കഴിഞ്ഞ ആഴ്ച ഞാൻ തിരുവനന്തപുരത്ത് പോകുന്നുണ്ട്, അവിടെ ചേട്ടനെ കാണും.",
+    "correct": "കഴിഞ്ഞ ആഴ്ച ഞാൻ തിരുവനന്തപുരത്ത് പോയിരുന്നു, അവിടെ ചേട്ടനെ കണ്ടു.",
+    "note": "Past adverb paired with present and future verbs"
+  },
+  {
+    "category": "tense_awkward_auxiliary",
+    "incorrect": "ഞാൻ അവനെ ഫോൺ വിളിച്ചപ്പോൾ അവൻ ഉറങ്ങുകയാണ് ചെയ്തു.",
+    "correct": "ഞാൻ അവനെ ഫോൺ വിളിച്ചപ്പോൾ അവൻ ഉറങ്ങുകയായിരുന്നു.",
+    "note": "Unnatural auxiliary verb 'ചെയ്തു' for continuous action"
+  },
+  {
+    "category": "tense_reported_speech",
+    "incorrect": "അവൻ ഇന്നലെ എന്റെ വീട്ടിൽ വരും എന്ന് പറഞ്ഞു, പക്ഷെ അവൻ വന്നില്ലായിരുന്നു.",
+    "correct": "അവൻ ഇന്നലെ എന്റെ വീട്ടിൽ വരുമെന്ന് പറഞ്ഞു, പക്ഷേ അവൻ വന്നില്ല.",
+    "note": "Sandhi in reported speech (വരുമെന്ന്) and spelling (പക്ഷേ)"
+  },
+  {
+    "category": "case_vibhakthi_error",
+    "incorrect": "ഞാൻ അവന് കൂടെ കളിച്ചു.",
+    "correct": "ഞാൻ അവന്റെ കൂടെ കളിച്ചു.",
+    "note": "Dative 'അവന്' instead of genitive 'അവന്റെ' before 'കൂടെ'"
+  },
+  {
+    "category": "case_vibhakthi_error",
+    "incorrect": "ഞാൻ കടയിലേക്ക് അരി വാങ്ങാൻ പോയി, പക്ഷേ കടയിൽ നിന്ന് അരി ഇല്ലായിരുന്നു.",
+    "correct": "ഞാൻ കടയിലേക്ക് അരി വാങ്ങാൻ പോയി, പക്ഷേ കടയിൽ അരി ഇല്ലായിരുന്നു.",
+    "note": "Ablative 'നിന്ന്' used instead of locative 'കടയിൽ'"
+  },
+  {
+    "category": "case_vibhakthi_missing",
+    "incorrect": "പിന്നെ രാഹുലിന്റെ കൂടെ ഞാൻ പാർക്ക് പോയി.",
+    "correct": "പിന്നെ രാഹുലിന്റെ കൂടെ ഞാൻ പാർക്കിലേക്ക് പോയി.",
+    "note": "Missing allative case suffix (-ഇലേക്ക്)"
+  },
+  {
+    "category": "case_vibhakthi_wrong_object",
+    "incorrect": "ഞാൻ പുസ്തകത്തിന് വായിച്ചു.",
+    "correct": "ഞാൻ പുസ്തകം വായിച്ചു.",
+    "note": "Unnecessary dative suffix on inanimate direct object"
+  },
+  {
+    "category": "case_vibhakthi_wrong_subject",
+    "incorrect": "അവന് പനി വന്നു, അതുകൊണ്ട് അവന്റെ ഡോക്ടറെ കാണാൻ പോയി.",
+    "correct": "അവന് പനി വന്നു, അതുകൊണ്ട് അവൻ ഡോക്ടറെ കാണാൻ പോയി.",
+    "note": "Genitive 'അവന്റെ' instead of nominative 'അവൻ'"
+  },
+  {
+    "category": "pronoun_gender_inanimate",
+    "incorrect": "എന്റെ അമ്മ നല്ല ആഹാരം ഉണ്ടാക്കുന്നുണ്ട്, ഞാൻ അവൾ കഴിച്ചിട്ട് രുചി ഉണ്ടെന്ന് പറഞ്ഞു.",
+    "correct": "എന്റെ അമ്മ നല്ല ആഹാരം ഉണ്ടാക്കുന്നുണ്ട്, ഞാൻ അത് കഴിച്ചിട്ട് രുചി ഉണ്ടെന്ന് പറഞ്ഞു.",
+    "note": "Human feminine pronoun 'അവൾ' used for inanimate food 'ആഹാരം'"
+  },
+  {
+    "category": "pronoun_number_respect",
+    "incorrect": "അധ്യാപകൻ ക്ലാസ്സിൽ വന്നു. അവർ കുട്ടികളോട് പാഠം വായിക്കാൻ പറഞ്ഞു.",
+    "correct": "അധ്യാപകൻ ക്ലാസ്സിൽ വന്നു. അദ്ദേഹം കുട്ടികളോട് പാഠം വായിക്കാൻ പറഞ്ഞു.",
+    "note": "Plural 'അവർ' used instead of respectful singular 'അദ്ദേഹം'"
+  },
+  {
+    "category": "pronoun_number_singular",
+    "incorrect": "പക്ഷെ കുട്ടി അത് കേട്ടില്ല, അവർ ജനാലയിലൂടെ പുറത്തേക്ക് നോക്കി ഇരിക്കുകയായിരുന്നു.",
+    "correct": "പക്ഷേ കുട്ടി അത് കേട്ടില്ല, അവൻ ജനാലയിലൂടെ പുറത്തേക്ക് നോക്കിയിരിക്കുകയായിരുന്നു.",
+    "note": "Plural 'അവർ' used for a single child"
+  },
+  {
+    "category": "negation_error",
+    "incorrect": "ഈ കറിയിൽ ഉപ്പ് കുറവാണ്, അതുകൊണ്ട് എനിക്ക് ഇനി വേണം ഇല്ല.",
+    "correct": "ഈ കറിയിൽ ഉപ്പ് കുറവാണ്, അതുകൊണ്ട് എനിക്ക് ഇനി വേണ്ട.",
+    "note": "Literal negation 'വേണം ഇല്ല' instead of 'വേണ്ട'"
+  },
+  {
+    "category": "negation_error",
+    "incorrect": "അവൻ ഇന്നലെ സ്കൂളിൽ പോയില്ല ഇല്ല.",
+    "correct": "അവൻ ഇന്നലെ സ്കൂളിൽ പോയില്ല.",
+    "note": "Double negation error"
+  },
+  {
+    "category": "redundancy_repetition",
+    "incorrect": "എന്റെ ഏറ്റവും വലിയ വലിയ ആഗ്രഹം ഒരു ഡോക്ടർ ആകുക എന്നതാണ് എന്ന് ഞാൻ കരുതുന്നു.",
+    "correct": "ഒരു ഡോക്ടർ ആകുക എന്നതാണ് എന്റെ ഏറ്റവും വലിയ ആഗ്രഹം.",
+    "note": "Word duplication and verbose phrasing"
+  },
+  {
+    "category": "redundancy_synonym",
+    "incorrect": "ദിവസവും രാവിലെ എപ്പോഴും ഞാൻ നേരത്തെ എഴുന്നേൽക്കും.",
+    "correct": "ദിവസവും രാവിലെ ഞാൻ നേരത്തെ എഴുന്നേൽക്കും.",
+    "note": "Redundant time adverbs ('ദിവസവും' and 'എപ്പോഴും')"
+  },
+  {
+    "category": "redundancy_bilingual",
+    "incorrect": "തിരിച്ച് വീട്ടിലേക്ക് വരുന്ന വഴിക്ക് ഞാൻ ഒരു ചുവന്ന നിറത്തിലുള്ള റെഡ് കാർ കണ്ടു.",
+    "correct": "തിരിച്ച് വീട്ടിലേക്ക് വരുന്ന വഴിക്ക് ഞാൻ ഒരു ചുവന്ന കാർ കണ്ടു.",
+    "note": "Bilingual redundancy ('ചുവന്ന നിറത്തിലുള്ള' + 'റെഡ്')"
+  },
+  {
+    "category": "voice_passive_unnatural",
+    "incorrect": "ആ കത്ത് അവനാൽ എഴുതപ്പെടുകയും അത് അവൻ തപാലിൽ ഇടുകയും ചെയ്തു.",
+    "correct": "അവൻ ആ കത്ത് എഴുതി തപാലിൽ ഇട്ടു.",
+    "note": "Unnatural passive/active mix (കർമ്മണി പ്രയോഗം)"
+  },
+  {
+    "category": "voice_passive_error",
+    "incorrect": "ഈ വീട് രാമൻ പണിയിപ്പിക്കപ്പെട്ടു.",
+    "correct": "ഈ വീട് രാമൻ പണിയിപ്പിച്ചു.",
+    "note": "Passive suffix used with nominative subject instead of instrumental"
+  },
+  {
+    "category": "syntax_word_order",
+    "incorrect": "ഇന്നലെ ഞാൻ സിനിമ കാണാൻ പോയി രാമുവിന്റെ കൂടെ.",
+    "correct": "ഇന്നലെ ഞാൻ രാമുവിന്റെ കൂടെ സിനിമ കാണാൻ പോയി.",
+    "note": "Postpositional phrase placed after the finite verb (disrupting SOV order)"
+  },
+  {
+    "category": "punctuation_question_mark",
+    "incorrect": "നീ ഇന്ന് സ്കൂളിൽ പോകുന്നുണ്ടോ.",
+    "correct": "നീ ഇന്ന് സ്കൂളിൽ പോകുന്നുണ്ടോ?",
+    "note": "Interrogative sentence ending with a period instead of question mark"
+  },
+  {
+    "category": "punctuation_spacing",
+    "incorrect": "അവൻ വന്നു , പക്ഷേ അവൾ പോയി .",
+    "correct": "അവൻ വന്നു, പക്ഷേ അവൾ പോയി.",
+    "note": "Extra spaces before comma and period"
+  },
+  {
+    "category": "colloquial_to_formal",
+    "incorrect": "അവൻ വന്നിട്ട് പോണ്, ഞാൻ പിന്നാലെ ചെല്ലാട്ടോ.",
+    "correct": "അവൻ വന്നിട്ട് പോവുകയാണ്, ഞാൻ പിന്നാലെ ചെല്ലാം.",
+    "note": "Spoken/slang contraction normalization to standard written Malayalam"
+  },
+  {
+    "category": "sandhi_lopam",
+    "incorrect": "ആനയുടെ പുറത്ത് കയറി.",
+    "correct": "ആനയുടെ പുറത്തുകയറി.",
+    "note": "Compound spacing / sandhi integration"
+  },
+  {
+    "category": "sandhi_agama",
+    "incorrect": "മഴ ആൽ റോഡ് നനഞ്ഞു.",
+    "correct": "മഴയാൽ റോഡ് നനഞ്ഞു.",
+    "note": "Missing glide consonant 'യ' (യകാരാഗമം)"
+  },
+  {
+    "category": "sandhi_agama",
+    "incorrect": "ആ പുഴ അരികിൽ ഒരു വീടുണ്ട്.",
+    "correct": "ആ പുഴയരികിൽ ഒരു വീടുണ്ട്.",
+    "note": "Missing glide 'യ' in compound formation"
+  },
+  {
+    "category": "sandhi_dritva",
+    "incorrect": "പച്ച കളർ ഉള്ള പഴം.",
+    "correct": "പച്ചക്കായ.",
+    "note": "Missing gemination in compound (പച്ച + കായ = പച്ചക്കായ)"
+  },
+  {
+    "category": "sandhi_dritva",
+    "incorrect": "തല വേദന കാരണം ഉറങ്ങിയില്ല.",
+    "correct": "തലവേദന കാരണം ഉറങ്ങിയില്ല.",
+    "note": "Unnecessary space in compound noun"
+  },
+  {
+    "category": "sandhi_dritva",
+    "incorrect": "മഴ കാലം തുടങ്ങി.",
+    "correct": "മഴക്കാലം തുടങ്ങി.",
+    "note": "Missing consonant doubling (ക്ക) in dritva sandhi"
+  },
+  {
+    "category": "sandhi_dritva",
+    "incorrect": "കടൽ തീരത്ത് പോയി.",
+    "correct": "കടൽത്തീരത്ത് പോയി.",
+    "note": "Missing consonant doubling (ത്ത) in compound"
+  },
+  {
+    "category": "sandhi_adesa",
+    "incorrect": "നെൽ മണി.",
+    "correct": "നെന്മണി.",
+    "note": "Missing nasal assimilation (ൽ + മ -> ന്മ)"
+  },
+  {
+    "category": "sandhi_adesa",
+    "incorrect": "നൽ മ.",
+    "correct": "നന്മ.",
+    "note": "Missing adesa sandhi (ൽ + മ -> ന്മ)"
+  },
+  {
+    "category": "sandhi_lopam_vowel",
+    "incorrect": "കണ്ട് അത് പറഞ്ഞു.",
+    "correct": "കണ്ടത് പറഞ്ഞു.",
+    "note": "Unnecessary separation preventing chandrakkala elision"
+  },
+  {
+    "category": "spelling_tatsama_sanskrit",
+    "incorrect": "ഈ വിഷയത്തിൽ എനിക്ക് വലിയ താൽപര്യം ഇല്ല.",
+    "correct": "ഈ വിഷയത്തിൽ എനിക്ക് വലിയ താല്പര്യം ഇല്ല.",
+    "note": "Standard orthography prefers ല്പ over ൽപ in loanwords (context-dependent)"
+  },
+  {
+    "category": "spelling_tatsama_sanskrit",
+    "incorrect": "അദ്ദേഹത്തിന്റെ പ്രസംഘം വളരെ നന്നായിരുന്നു.",
+    "correct": "അദ്ദേഹത്തിന്റെ പ്രസംഗം വളരെ നന്നായിരുന്നു.",
+    "note": "Aspirate confusion (ഘ vs ഗ)"
+  },
+  {
+    "category": "spelling_tatsama_sanskrit",
+    "incorrect": "പരിശോധനയിൽ കാര്യങ്ങൾ വ്യക്കതമായി.",
+    "correct": "പരിശോധനയിൽ കാര്യങ്ങൾ വ്യക്തമായി.",
+    "note": "Wrong conjunct (ക്ക vs ക്ത)"
+  },
+  {
+    "category": "spelling_tatsama_sanskrit",
+    "incorrect": "അവൻ നല്ല അദൃാപകനാണ്.",
+    "correct": "അവൻ നല്ല അധ്യാപകനാണ്.",
+    "note": "Confusion between ഋ vowel sign and യ subscript (ദൃ vs ധ്യ)"
+  },
+  {
+    "category": "spelling_tatsama_sanskrit",
+    "incorrect": "അത് ഒരു വലിയ അബദ്ധമാണ്, ഞാൻ ഖേതിക്കുന്നു.",
+    "correct": "അത് ഒരു വലിയ അബദ്ധമാണ്, ഞാൻ ഖേദിക്കുന്നു.",
+    "note": "Voiceless 'ത' instead of voiced 'ദ'"
+  },
+  {
+    "category": "spelling_anuswara_visarga",
+    "incorrect": "പുനപരിശോധന ആവശ്യമാണ്.",
+    "correct": "പുനഃപരിശോധന ആവശ്യമാണ്.",
+    "note": "Missing visarga (ഃ)"
+  },
+  {
+    "category": "spelling_anuswara_visarga",
+    "incorrect": "മനശാന്തിയാണ് ഏറ്റവും പ്രധാനം.",
+    "correct": "മനഃശാന്തിയാണ് ഏറ്റവും പ്രധാനം.",
+    "note": "Missing visarga (ഃ) before ശ"
+  },
+  {
+    "category": "spelling_anuswara_visarga",
+    "incorrect": "സംയമനം പാലിച്ച് സംസാരിക്കുക.",
+    "correct": "സംയമനം പാലിച്ച് സംസാരിക്കുക.",
+    "note": "Valid negative example"
+  },
+  {
+    "category": "spelling_sibilants",
+    "incorrect": "ആശുപത്രിയിൽ വലിയ തിരക്കായിരുന്നു.",
+    "correct": "ആശുപത്രിയിൽ വലിയ തിരക്കായിരുന്നു.",
+    "note": "Valid negative example"
+  },
+  {
+    "category": "spelling_sibilants",
+    "incorrect": "എനിക്ക് നല്ല വിസപ്പ് ഉണ്ട്.",
+    "correct": "എനിക്ക് നല്ല വിശപ്പ് ഉണ്ട്.",
+    "note": "Sibilant confusion (സ vs ശ)"
+  },
+  {
+    "category": "spelling_sibilants",
+    "incorrect": "മനുശ്യൻ ഒരു സാമൂഹിക ജീവിയാണ്.",
+    "correct": "മനുഷ്യൻ ഒരു സാമൂഹിക ജീവിയാണ്.",
+    "note": "Sibilant confusion (ശ vs ഷ)"
+  },
+  {
+    "category": "spelling_sibilants",
+    "incorrect": "ആകാശം മേഘാവ്രതമാണ്.",
+    "correct": "ആകാശം മേഘാവൃതമാണ്.",
+    "note": "Vowel/ra confusion (വ്ര vs വൃ)"
+  },
+  {
+    "category": "spelling_nasals",
+    "incorrect": "അവൻ നല്ല കഠിനമായ ജോലി ചെയ്യുന്നു.",
+    "correct": "അവൻ കഠിനമായ ജോലി ചെയ്യുന്നു.",
+    "note": "Valid grammar, slight redundancy ('നല്ല കഠിനമായ')"
+  },
+  {
+    "category": "spelling_nasals",
+    "incorrect": "നിങ്ങൾ എവിടെയാണ് താമസികുനത്?",
+    "correct": "നിങ്ങൾ എവിടെയാണ് താമസിക്കുന്നത്?",
+    "note": "Missing gemination in 'ക്കുന്ന' (കുനത് vs ക്കുന്നത്)"
+  },
+  {
+    "category": "spelling_ra_vs_rra",
+    "incorrect": "അവൻ കത്ത് കീറി കളഞ്ഞു.",
+    "correct": "അവൻ കത്ത് കീറിക്കളഞ്ഞു.",
+    "note": "Compound verb doubling"
+  },
+  {
+    "category": "spelling_ra_vs_rra",
+    "incorrect": "ആ മരം മുറിച്ചു മാറ്റി.",
+    "correct": "ആ മരം മുറിച്ചുമാറ്റി.",
+    "note": "Compound verb spacing"
+  },
+  {
+    "category": "spelling_la_vs_retroflex_la",
+    "incorrect": "വെല്ലം കുടിച്ചു.",
+    "correct": "വെള്ളം കുടിച്ചു.",
+    "note": "Homophone error: വെല്ലം (jaggery) vs വെള്ളം (water)"
+  },
+  {
+    "category": "spelling_la_vs_retroflex_la",
+    "incorrect": "ആനയുടെ കാലു വലിയതാണ്.",
+    "correct": "ആനയുടെ കാൽ വലുതാണ്.",
+    "note": "Standard written form (വലുതാണ് vs വലിയതാണ്)"
+  },
+  {
+    "category": "homophone_confusion",
+    "incorrect": "ഞാൻ നിനക്ക് ഒരു വളി കാണിച്ചുതരാം.",
+    "correct": "ഞാൻ നിനക്ക് ഒരു വഴി കാണിച്ചുതരാം.",
+    "note": "ള vs ഴ confusion (വളി vs വഴി)"
+  },
+  {
+    "category": "homophone_confusion",
+    "incorrect": "കള്ളൻ പണം കവന്നു.",
+    "correct": "കള്ളൻ പണം കവർന്നു.",
+    "note": "Missing ർ (കവർന്നു vs കവന്നു)"
+  },
+  {
+    "category": "homophone_confusion",
+    "incorrect": "ആ കളിയിൽ അവൻ ജയിച്ചില്ല, തോററു.",
+    "correct": "ആ കളിയിൽ അവൻ ജയിച്ചില്ല, തോറ്റു.",
+    "note": "Wrong glyph sequence (ററു vs റ്റു)"
+  },
+  {
+    "category": "vowel_length_error",
+    "incorrect": "നീ ഇവിടെ വരൂ, നമുക്ക് സംസാരിക്കാം.",
+    "correct": "നീ ഇവിടെ വരൂ, നമുക്ക് സംസാരിക്കാം.",
+    "note": "Valid negative example"
+  },
+  {
+    "category": "vowel_length_error",
+    "incorrect": "അവൻ ഇപ്പോൽ പോയി.",
+    "correct": "അവൻ ഇപ്പോൾ പോയി.",
+    "note": "Short vowel 'ൊ' instead of long 'ോ'"
+  },
+  {
+    "category": "vowel_length_error",
+    "incorrect": "ആ വണ്ടി വേഗത്തിൽ ഓടുന്നുണ്ട്.",
+    "correct": "ആ വണ്ടി വേഗത്തിൽ ഓടുന്നുണ്ട്.",
+    "note": "Valid negative example"
+  },
+  {
+    "category": "vowel_sign_ordering",
+    "incorrect": "കേരളം മനോഹരമായ സംസ്ഥാനമാണ്.",
+    "correct": "കേരളം മനോഹരമായ സംസ്ഥാനമാണ്.",
+    "note": "Valid negative example"
+  },
+  {
+    "category": "case_vibhakthi_instrumental",
+    "incorrect": "ഞാൻ പേനയ്ക്ക് എഴുതി.",
+    "correct": "ഞാൻ പേനകൊണ്ട് എഴുതി.",
+    "note": "Dative 'പേനയ്ക്ക്' instead of instrumental 'പേനകൊണ്ട്'"
+  },
+  {
+    "category": "case_vibhakthi_sociative",
+    "incorrect": "ഞാൻ അച്ഛനിൽ സംസാരിച്ചു.",
+    "correct": "ഞാൻ അച്ഛനോട് സംസാരിച്ചു.",
+    "note": "Locative 'അച്ഛനിൽ' instead of sociative 'അച്ഛനോട്'"
+  },
+  {
+    "category": "case_vibhakthi_ablative",
+    "incorrect": "മരത്തിന്റെ മുകളിൽ ഓടി വീണു.",
+    "correct": "മരത്തിന്റെ മുകളിൽ നിന്ന് വീണു.",
+    "note": "Wrong verb/postposition combination"
+  },
+  {
+    "category": "case_vibhakthi_locative",
+    "incorrect": "പുസ്തകം മേശയുടെ ഉണ്ട്.",
+    "correct": "പുസ്തകം മേശയുടെ മുകളിൽ ഉണ്ട്.",
+    "note": "Missing postposition 'മുകളിൽ'"
+  },
+  {
+    "category": "postposition_error",
+    "incorrect": "അവൻ കാരണം ആയിട്ടാണ് എല്ലാം നടന്നത്.",
+    "correct": "അവൻ കാരണമാണ് എല്ലാം നടന്നത്.",
+    "note": "Wordy postposition phrasing"
+  },
+  {
+    "category": "comparative_superlative",
+    "incorrect": "രാഹുൽ സുരേഷിനെ പോലെ നല്ല മിടുക്കനാണ് ഏറ്റവും.",
+    "correct": "രാഹുൽ സുരേഷിനെപ്പോലെ മിടുക്കനാണ്.",
+    "note": "Misplaced superlative 'ഏറ്റവും' and missing gemination 'പ്പോലെ'"
+  },
+  {
+    "category": "comparative_superlative",
+    "incorrect": "ഈ പഴം ആ പഴത്തിനേക്കാൾ ഏറ്റവും മധുരമുള്ളതാണ്.",
+    "correct": "ഈ പഴം ആ പഴത്തേക്കാൾ മധുരമുള്ളതാണ്.",
+    "note": "Mixing comparative (-നേക്കാൾ) with superlative (ഏറ്റവും)"
+  },
+  {
+    "category": "verb_agreement_polarity",
+    "incorrect": "നിങ്ങൾക്ക് ഈ സിനിമ ഇഷ്ടമാണോ? ഇല്ല, എനിക്ക് ഇഷ്ടമാണ്.",
+    "correct": "നിങ്ങൾക്ക് ഈ സിനിമ ഇഷ്ടമാണോ? അതെ, എനിക്ക് ഇഷ്ടമാണ്.",
+    "note": "Polarity mismatch between 'ഇല്ല' and affirmative verb"
+  },
+  {
+    "category": "verb_agreement_conditional",
+    "incorrect": "മഴ പെയ്യുന്നെങ്കിൽ ഞാൻ വരില്ല.",
+    "correct": "മഴ പെയ്യുകയാണെങ്കിൽ ഞാൻ വരില്ല.",
+    "note": "Unnatural conditional suffix attachment"
+  },
+  {
+    "category": "verb_agreement_imperative",
+    "incorrect": "ദയവായി ഇങ്ങോട്ട് വരാം.",
+    "correct": "ദയവായി ഇങ്ങോട്ട് വരൂ.",
+    "note": "Declarative/permissive 'വരാം' instead of polite imperative 'വരൂ'"
+  },
+  {
+    "category": "particle_clitic_error",
+    "incorrect": "അവനും പോയി, അവളും പോയി, ഞാനും പോയി അല്ലേ.",
+    "correct": "അവനും അവളും ഞാനും പോയി.",
+    "note": "Excessive repetition of inclusive clitic (-ഉം)"
+  },
+  {
+    "category": "particle_clitic_error",
+    "incorrect": "ഇത് തന്നെ ആണ് ഞാൻ പറഞ്ഞത്.",
+    "correct": "ഇതുതന്നെയാണ് ഞാൻ പറഞ്ഞത്.",
+    "note": "Clitic particle spacing (ഇതുതന്നെയാണ്)"
+  },
+  {
+    "category": "code_mixing_redundant",
+    "incorrect": "എനിക്ക് ഇന്ന് ഓഫീസിൽ ഫ്രീ ടൈം സമയം ഇല്ല.",
+    "correct": "എനിക്ക് ഇന്ന് ഓഫീസിൽ ഒഴിവുസമയമില്ല.",
+    "note": "Bilingual redundancy ('ഫ്രീ ടൈം' + 'സമയം')"
+  },
+  {
+    "category": "code_mixing_redundant",
+    "incorrect": "ദയവായി പ്ലീസ് ഈ ഡോർ ഒന്ന് ക്ലോസ് ചെയ്യൂ.",
+    "correct": "ദയവായി ഈ വാതിൽ ഒന്ന് അടയ്ക്കൂ.",
+    "note": "Bilingual redundancy ('ദയവായി' + 'പ്ലീസ്')"
+  },
+  {
+    "category": "colloquial_to_standard",
+    "incorrect": "അവൻ ഇപ്പൊ വരോ?",
+    "correct": "അവൻ ഇപ്പോൾ വരുമോ?",
+    "note": "Spoken contractions (ഇപ്പൊ -> ഇപ്പോൾ, വരോ -> വരുമോ)"
+  },
+  {
+    "category": "colloquial_to_standard",
+    "incorrect": "നീ എന്ത്വാ ഈ പറയണേ?",
+    "correct": "നീ എന്താണ് ഈ പറയുന്നത്?",
+    "note": "Regional colloquialism to standard written Malayalam"
+  },
+  {
+    "category": "colloquial_to_standard",
+    "incorrect": "എനിക്ക് ഒന്നുല്ല, നീ പോയിക്കോ.",
+    "correct": "എനിക്ക് ഒന്നുമില്ല, നീ പൊയ്ക്കോളൂ.",
+    "note": "Spoken contraction to formal written Malayalam"
+  },
+  {
+    "category": "punctuation_conjunction",
+    "incorrect": "അവൻ പഠിച്ചു. പക്ഷെ ജയിച്ചില്ല.",
+    "correct": "അവൻ പഠിച്ചു; പക്ഷേ, ജയിച്ചില്ല.",
+    "note": "Sentence fragment before conjunction + spelling of പക്ഷേ"
+  },
+  {
+    "category": "punctuation_exclamation",
+    "incorrect": "എത്ര മനോഹരമായ പൂവ്.",
+    "correct": "എത്ര മനോഹരമായ പൂവ്!",
+    "note": "Exclamatory sentence ending with period"
+  },
+  {
+    "category": "number_noun_agreement",
+    "incorrect": "അഞ്ച് വിദ്യാർത്ഥികൾ വന്നു. ആ അഞ്ച് വിദ്യാർത്ഥി നല്ലവൻ ആയിരുന്നു.",
+    "correct": "അഞ്ച് വിദ്യാർത്ഥികൾ വന്നു. ആ അഞ്ച് വിദ്യാർത്ഥികൾ നല്ലവരായിരുന്നു.",
+    "note": "Plural noun 'വിദ്യാർത്ഥികൾ' paired with singular predicate 'നല്ലവൻ'"
+  },
+  {
+    "category": "tense_habitual_error",
+    "incorrect": "സൂര്യൻ കിഴക്ക് ഉദിച്ചു.",
+    "correct": "സൂര്യൻ കിഴക്ക് ഉദിക്കുന്നു.",
+    "note": "Past tense used for a universal/habitual truth"
+  },
+  {
+    "category": "case_vibhakthi_ablative_source",
+    "incorrect": "ഞാൻ രാമുവിനോട് പേന വാങ്ങി.",
+    "correct": "ഞാൻ രാമുവിന്റെ അടുത്തുനിന്ന് പേന വാങ്ങി.",
+    "note": "Sociative '-ഓട്' instead of ablative source 'അടുത്തുനിന്ന്' with വാങ്ങി"
+  },
+  {
+    "category": "case_vibhakthi_locative_placement",
+    "incorrect": "അത് മേശയിൽ നിന്നും വച്ചു.",
+    "correct": "അത് മേശയുടെ മുകളിൽ വച്ചു.",
+    "note": "Ablative 'നിന്നും' instead of locative placement 'മുകളിൽ'"
+  },
+  {
+    "category": "spelling_munnil_kure",
+    "incorrect": "അവൻ്റെ വീടിന് മുൻപിൽ കുറെ കുട്ടികൾ കളിക്കുന്നത് കണ്ടു",
+    "correct": "അവന്റെ വീടിനു മുന്നിൽ കുറേ കുട്ടികൾ കളിക്കുന്നത് കണ്ടു.",
+    "note": "മുൻപിൽ -> മുന്നിൽ, കുറെ -> കുറേ, missing full stop"
+  }
+]

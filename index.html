@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A free, open-source Malayalam grammar and spelling checker that runs entirely in your browser." />
+  <title>Ezhuthachan+ Beta — Malayalam Grammar Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Ezhuthachan+ Beta home">
+      <span class="brand-mark">അ</span>
+      <span><strong>Ezhuthachan+ Beta</strong><small>മലയാളം വ്യാകരണ പരിശോധകൻ · Malayalam Grammar Checker</small></span>
+    </a>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Free · Open source · No sign-up</p>
+      <h1>Write better Malayalam,<br /><span>one sentence at a time.</span></h1>
+      <p class="subtitle">Paste Malayalam, Manglish or English below and get the corrected text instantly — spelling, grammar, verb forms and punctuation, privately in your browser. No API, works offline.</p>
+    </section>
+
+    <section class="stats" aria-label="Text statistics">
+      <div class="stat"><strong id="wordCount">0</strong><span>Words</span></div>
+      <div class="stat"><strong id="charCount">0</strong><span>Characters</span></div>
+      <div class="stat"><strong id="sentenceCount">0</strong><span>Sentences</span></div>
+      <div class="stat score"><strong id="score">—</strong><span>Writing score</span></div>
+    </section>
+
+    <section class="editor-grid">
+      <article class="card">
+        <div class="card-head">
+          <h2>Your text</h2>
+          <div class="actions">
+            <button id="sampleBtn" class="btn ghost" type="button">Try a sample</button>
+            <button id="clearBtn" class="btn ghost" type="button">Clear</button>
+          </div>
+        </div>
+        <textarea id="input" lang="ml" spellcheck="false" placeholder="ഇവിടെ മലയാളം വാചകം എഴുതുക അല്ലെങ്കിൽ ഒട്ടിക്കുക…"></textarea>
+        <div class="card-foot">
+          <span id="readingTime">0 min read</span>
+          <button id="checkBtn" class="btn primary" type="button">Check grammar →</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Corrected text</h2>
+          <div class="actions">
+            <button id="copyBtn" class="btn ghost" type="button">Copy</button>
+            <button id="downloadBtn" class="btn ghost" type="button">Download .txt</button>
+          </div>
+        </div>
+        <p id="corrected" class="corrected corrected-main" lang="ml">—</p>
+        <div class="corrected-box">
+          <div class="card-head compact">
+            <h3>What was fixed <span id="issueBadge" class="badge" hidden>0</span></h3>
+            <button id="applyAllBtn" class="btn ghost" type="button" disabled>Apply all to my text</button>
+          </div>
+          <div id="results" class="results">
+            <div class="empty">
+              <div class="empty-icon">✍️</div>
+              <h3>Nothing checked yet</h3>
+              <p>Add Malayalam, Manglish or English text to see corrections.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="features">
+      <div><h3>🔤 Spelling &amp; typos</h3><p>Malayalam dictionary plus typo detection, chillu forms and Manglish conversion.</p></div>
+      <div><h3>📐 Grammar</h3><p>Verb forms, sandhi joining, question marks, English grammar and punctuation.</p></div>
+      <div><h3>🔒 Private</h3><p>Your text never leaves your device. No server, no tracking.</p></div>
+    </section>
+  </main>
+
+  <footer>Built with ❤️ for Malayalam · MIT Licensed · <a href="https://github.com/" target="_blank" rel="noreferrer">View on GitHub</a></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/model.js"></script>
+  <script src="assets/js/checker.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

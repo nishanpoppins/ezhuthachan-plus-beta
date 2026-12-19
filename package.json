@@ -1,0 +1,21 @@
+{
+  "author": "Nishan",
+  "description": "Offline Malayalam grammar checker: corrected text for Malayalam, Manglish and English. No API, runs entirely in your browser.",
+  "keywords": [
+    "malayalam",
+    "grammar-checker",
+    "spelling",
+    "kerala",
+    "nlp"
+  ],
+  "license": "MIT",
+  "main": "assets/js/checker.js",
+  "name": "ezhuthachan-plus-beta",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test tests/checker.test.js",
+    "benchmark": "node tests/benchmark.js",
+    "train": "python3 training/train.py"
+  },
+  "version": "2.2.0"
+}
